@@ -1,11 +1,12 @@
 # Universal2DMirrorEOS
-Simple Unity Multiplayer Game Template with Mirror and Epic Online Services
+A simple Unity multiplayer game template built with Mirror and Epic Online Services (EOS).
 
-# WHAT DOES THIS REPO ALREADY HAS?
-+ Mirror
-+ Epic Online Services (EOS) - from WeLoveJesusChrist/EOSTransport repositoriy.
-+ Sample loading scene to connect EOS (You don't need to do anything to connect)
-+ Sample project tree with some sample scripts (You can remove it if you want - no problem)
+## What does this repo already have?
+* **Mirror** Networking
+* **Epic Online Services (EOS)** - from the [WeLoveJesusChrist/EOSTransport](https://github.com/WeLoveJesusChrist/EOSTransport) repository.
+* **Sample loading scene** to connect to EOS (no extra setup required).
+* **Sample project structure** with example scripts (feel free to remove them if you don't need them).
 
-# HOW TO USE ?
-+ Just write your EOS Api keys to Assets/ApiKeys/EosApiKey -> And done, you can start coding right now!
+## How to use?
+1. Enter your EOS API keys in `Assets/ApiKeys/EosApiKey`.
+2. That's it! You are ready to start coding right away.
