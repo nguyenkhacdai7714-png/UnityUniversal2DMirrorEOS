@@ -1,16 +1,7 @@
-using UnityEngine;
-
-public class Enums : MonoBehaviour
+public enum PP // Player Prefs Enum
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    NONE,
+    PP,
+    NICKNAME,
+    PLAYER_COUNT
 }
